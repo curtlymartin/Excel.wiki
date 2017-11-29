@@ -4,7 +4,7 @@ Welcome to the Excel wiki!
 
 [fdwd](https://github.com/curtlymartin/Excel/blob/master/macro_list_with%20shortcuts.vb)
 
-`Sub Fill_Blank_Cells()
+``Sub Fill_Blank_Cells()
 'Fills adjacent blank cells
 Selection.SpecialCells(xlCellTypeBlanks).Select
 Selection.FormulaR1C1 = "=R[-1]C"
@@ -208,5 +208,4 @@ Private Sub Shortcuts()
     Application.OnKey "^h", "Header"
     Application.OnKey "^j", "Adjust_cols"
     Application.OnKey "^w", "format"
-End Sub`
-
+End Sub``
